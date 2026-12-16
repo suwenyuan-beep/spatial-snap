@@ -29,7 +29,7 @@ enum class BgmTrack(val code: String, val label: String, val rawResId: Int) {
     JP_15("jp_15", "远方故里", R.raw.bgm_jp_15),
     JP_16("jp_16", "静寂之森", R.raw.bgm_jp_16),
     JP_17("jp_17", "静寂之夜", R.raw.bgm_jp_17),
-    JP_18("jp_18", "大正浪漫", R.raw.bgm_jp_18),
+    JP_18("jp_18", "浮光掠影", R.raw.bgm_jp_18),
     JP_19("jp_19", "微雨心事", R.raw.bgm_jp_19),
     JP_20("jp_20", "星愿轻吟", R.raw.bgm_jp_20),
     JP_21("jp_21", "浅秋微凉", R.raw.bgm_jp_21),
