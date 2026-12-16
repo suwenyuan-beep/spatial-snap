@@ -55,22 +55,9 @@ android {
         noCompress += listOf(".ply", ".spz", ".glb", ".gltf")
     }
 
-    signingConfigs {
-        create("release") {
-            val ksFile = file("../../keystore/spatialsnap-release.jks")
-            if (ksFile.exists()) {
-                storeFile = ksFile
-                storePassword = (project.findProperty("release.storePassword") as String?) ?: "SpatialSnap2026!"
-                keyAlias = (project.findProperty("release.keyAlias") as String?) ?: "spatialsnap"
-                keyPassword = (project.findProperty("release.keyPassword") as String?) ?: "SpatialSnap2026!"
-            }
-        }
-    }
-
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
